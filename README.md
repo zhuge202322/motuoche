@@ -4,12 +4,12 @@ Next.js website and admin backend for HONLG Walton motorcycles and motorcycle pa
 
 ## Deploy To Vercel
 
-Use `houtai` as the Vercel project root directory.
+Use the repository root as the Vercel project root directory.
 
 Required environment variables:
 
 ```env
-DATABASE_URL="file:./dev.db"
+DATABASE_URL="file:./prisma/dev.db"
 ADMIN_JWT_SECRET="replace-this-with-a-long-random-string"
 PAYPAL_ENV="sandbox"
 PAYPAL_CLIENT_ID=""
@@ -38,4 +38,3 @@ The local dev script uses port `6661` by default. You can override it with:
 ```bash
 npx next dev -p 6662
 ```
-
