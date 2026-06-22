@@ -1,0 +1,1476 @@
+{
+  "categories": [
+    {
+      "slug": "motorcycles",
+      "name": "Motorcycles",
+      "description": "Complete HONLG motorcycle models for distributors, fleet buyers, and assembly partners.",
+      "image": "/site-assets/motorcycles/hl110-15.jpg"
+    },
+    {
+      "slug": "transmission-drive",
+      "name": "Transmission, Frame & Drive",
+      "description": "Drive chain, sprockets, rims, tires, absorbers, frame and daily replacement chassis parts.",
+      "image": "/site-assets/parts/transmission-drive/headlight-guard.jpg"
+    },
+    {
+      "slug": "general-accessories",
+      "name": "General Components & Accessories",
+      "description": "Mirrors, saddles, tanks, side covers, lock sets, filters, tools and general accessory items.",
+      "image": "/site-assets/parts/general-accessories/valve-covers-01.jpg"
+    },
+    {
+      "slug": "control-electrical",
+      "name": "Control & Electrical",
+      "description": "Switches, wiring harness, lamps, regulators, batteries, meters, brake and control cables.",
+      "image": "/site-assets/parts/control-electrical/switch-assy.jpg"
+    },
+    {
+      "slug": "engine-parts",
+      "name": "Motorcycle Engines & Parts",
+      "description": "Engine assemblies, cylinder head parts, piston kits, crank shafts, clutch and transmission internals.",
+      "image": "/site-assets/parts/engine-parts/cam-comp.jpg"
+    }
+  ],
+  "products": [
+    {
+      "type": "motorcycle",
+      "name": "HONLG HL110-15",
+      "slug": "motorcycle-hl110-15",
+      "categorySlug": "motorcycles",
+      "image": "/site-assets/motorcycles/hl110-15.jpg",
+      "price": "",
+      "size": "110cc",
+      "featured": true,
+      "shortDescription": "HL110-15 motorcycle model for distributors, assembly partners, fleet buyers, and retail inquiries."
+    },
+    {
+      "type": "motorcycle",
+      "name": "HONLG HL125-10",
+      "slug": "motorcycle-hl125-10",
+      "categorySlug": "motorcycles",
+      "image": "/site-assets/motorcycles/hl125-10.jpg",
+      "price": "",
+      "size": "125cc",
+      "featured": true,
+      "shortDescription": "HL125-10 motorcycle model for distributors, assembly partners, fleet buyers, and retail inquiries."
+    },
+    {
+      "type": "motorcycle",
+      "name": "HONLG HL125-11",
+      "slug": "motorcycle-hl125-11",
+      "categorySlug": "motorcycles",
+      "image": "/site-assets/motorcycles/hl125-11.jpg",
+      "price": "",
+      "size": "125cc",
+      "featured": true,
+      "shortDescription": "HL125-11 motorcycle model for distributors, assembly partners, fleet buyers, and retail inquiries."
+    },
+    {
+      "type": "motorcycle",
+      "name": "HONLG HL125-5G",
+      "slug": "motorcycle-hl125-5g",
+      "categorySlug": "motorcycles",
+      "image": "/site-assets/motorcycles/hl125-5g.jpg",
+      "price": "",
+      "size": "125cc",
+      "featured": true,
+      "shortDescription": "HL125-5G motorcycle model for distributors, assembly partners, fleet buyers, and retail inquiries."
+    },
+    {
+      "type": "motorcycle",
+      "name": "HONLG HL125-8",
+      "slug": "motorcycle-hl125-8",
+      "categorySlug": "motorcycles",
+      "image": "/site-assets/motorcycles/hl125-8.jpg",
+      "price": "",
+      "size": "125cc",
+      "featured": true,
+      "shortDescription": "HL125-8 motorcycle model for distributors, assembly partners, fleet buyers, and retail inquiries."
+    },
+    {
+      "type": "motorcycle",
+      "name": "HONLG HL150-3A",
+      "slug": "motorcycle-hl150-3a",
+      "categorySlug": "motorcycles",
+      "image": "/site-assets/motorcycles/hl150-3a.jpg",
+      "price": "",
+      "size": "150cc",
+      "featured": true,
+      "shortDescription": "HL150-3A motorcycle model for distributors, assembly partners, fleet buyers, and retail inquiries."
+    },
+    {
+      "type": "motorcycle",
+      "name": "HONLG HL150-5G",
+      "slug": "motorcycle-hl150-5g",
+      "categorySlug": "motorcycles",
+      "image": "/site-assets/motorcycles/hl150-5g.jpg",
+      "price": "",
+      "size": "150cc",
+      "featured": true,
+      "shortDescription": "HL150-5G motorcycle model for distributors, assembly partners, fleet buyers, and retail inquiries."
+    },
+    {
+      "type": "motorcycle",
+      "name": "HONLG HL150-9",
+      "slug": "motorcycle-hl150-9",
+      "categorySlug": "motorcycles",
+      "image": "/site-assets/motorcycles/hl150-9.jpg",
+      "price": "",
+      "size": "150cc",
+      "featured": true,
+      "shortDescription": "HL150-9 motorcycle model for distributors, assembly partners, fleet buyers, and retail inquiries."
+    },
+    {
+      "type": "motorcycle",
+      "name": "HONLG HL150",
+      "slug": "motorcycle-hl150",
+      "categorySlug": "motorcycles",
+      "image": "/site-assets/motorcycles/hl150.jpg",
+      "price": "",
+      "size": "150cc",
+      "featured": false,
+      "shortDescription": "HL150 motorcycle model for distributors, assembly partners, fleet buyers, and retail inquiries."
+    },
+    {
+      "type": "motorcycle",
+      "name": "HONLG HL200-9",
+      "slug": "motorcycle-hl200-9",
+      "categorySlug": "motorcycles",
+      "image": "/site-assets/motorcycles/hl200-9.jpg",
+      "price": "",
+      "size": "200cc",
+      "featured": false,
+      "shortDescription": "HL200-9 motorcycle model for distributors, assembly partners, fleet buyers, and retail inquiries."
+    },
+    {
+      "type": "motorcycle",
+      "name": "HONLG HL200-CK",
+      "slug": "motorcycle-hl200-ck",
+      "categorySlug": "motorcycles",
+      "image": "/site-assets/motorcycles/hl200-ck.jpg",
+      "price": "",
+      "size": "200cc",
+      "featured": false,
+      "shortDescription": "HL200-CK motorcycle model for distributors, assembly partners, fleet buyers, and retail inquiries."
+    },
+    {
+      "type": "motorcycle",
+      "name": "HONLG HL200GY-5",
+      "slug": "motorcycle-hl200gy-5",
+      "categorySlug": "motorcycles",
+      "image": "/site-assets/motorcycles/hl200gy-5.jpg",
+      "price": "",
+      "size": "200cc",
+      "featured": false,
+      "shortDescription": "HL200GY-5 motorcycle model for distributors, assembly partners, fleet buyers, and retail inquiries."
+    },
+    {
+      "type": "motorcycle",
+      "name": "HONLG HL250-C5C",
+      "slug": "motorcycle-hl250-c5c",
+      "categorySlug": "motorcycles",
+      "image": "/site-assets/motorcycles/hl250-c5c.jpg",
+      "price": "",
+      "size": "250cc",
+      "featured": false,
+      "shortDescription": "HL250-C5C motorcycle model for distributors, assembly partners, fleet buyers, and retail inquiries."
+    },
+    {
+      "type": "motorcycle",
+      "name": "HONLG HL250ZH-7",
+      "slug": "motorcycle-hl250zh-7",
+      "categorySlug": "motorcycles",
+      "image": "/site-assets/motorcycles/hl250zh-7.jpg",
+      "price": "",
+      "size": "250cc",
+      "featured": false,
+      "shortDescription": "HL250ZH-7 motorcycle model for distributors, assembly partners, fleet buyers, and retail inquiries."
+    },
+    {
+      "type": "part",
+      "name": "Headlight Guard",
+      "slug": "part-headlight-guard",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/headlight-guard.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": true,
+      "shortDescription": "Headlight Guard for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Front Rim",
+      "slug": "part-front-rim",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/front-rim.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": true,
+      "shortDescription": "Front Rim for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Front Chain Wheel",
+      "slug": "part-front-chain-wheel",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/front-chain-wheel.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": true,
+      "shortDescription": "Front Chain Wheel for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Handlebar Grips",
+      "slug": "part-handlebar-grips",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/handlebar-grips.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": true,
+      "shortDescription": "Handlebar Grips for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Balance Bar",
+      "slug": "part-balance-bar",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/balance-bar.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": true,
+      "shortDescription": "Balance Bar for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Side Stand",
+      "slug": "part-side-stand",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/side-stand.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": true,
+      "shortDescription": "Side Stand for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Steering Stem Lower",
+      "slug": "part-steering-stem-lower",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/steering-stem-lower.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": true,
+      "shortDescription": "Steering Stem Lower for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Chain",
+      "slug": "part-chain",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/chain.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": true,
+      "shortDescription": "Chain for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Rear Tire",
+      "slug": "part-rear-tire",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/rear-tire.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": true,
+      "shortDescription": "Rear Tire for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Kickstarter",
+      "slug": "part-kickstarter",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/kickstarter.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": true,
+      "shortDescription": "Kickstarter for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Handle Bar",
+      "slug": "part-handle-bar",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/handle-bar.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": true,
+      "shortDescription": "Handle Bar for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Pedal Small",
+      "slug": "part-pedal-small",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/pedal-small.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": true,
+      "shortDescription": "Pedal Small for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Pedal Large",
+      "slug": "part-pedal-large",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/pedal-large.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": true,
+      "shortDescription": "Pedal Large for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Front Absorber",
+      "slug": "part-front-absorber",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/front-absorber.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": true,
+      "shortDescription": "Front Absorber for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Center Stand",
+      "slug": "part-center-stand",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/center-stand.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": true,
+      "shortDescription": "Center Stand for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Brake Master Cyliner With Light",
+      "slug": "part-brake-master-cyliner-with-light",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/brake-master-cyliner-with-light.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": true,
+      "shortDescription": "Brake Master Cyliner With Light for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Rear Absorber",
+      "slug": "part-rear-absorber",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/rear-absorber.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Rear Absorber for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Bearing 6302",
+      "slug": "part-bearing-6302",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/bearing-6302.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Bearing 6302 for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Front Fender",
+      "slug": "part-front-fender",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/front-fender.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Front Fender for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Headlight Bracket",
+      "slug": "part-headlight-bracket",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/headlight-bracket.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Headlight Bracket for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Bumper",
+      "slug": "part-bumper",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/bumper.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Bumper for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Bearing 6202",
+      "slug": "part-bearing-6202",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/bearing-6202.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Bearing 6202 for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Steering Stem Bearing",
+      "slug": "part-steering-stem-bearing",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/steering-stem-bearing.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Steering Stem Bearing for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Rear Backrest",
+      "slug": "part-rear-backrest",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/rear-backrest.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Rear Backrest for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Throttle Grip",
+      "slug": "part-throttle-grip",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/throttle-grip.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Throttle Grip for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Chain Adjuster",
+      "slug": "part-chain-adjuster",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/chain-adjuster.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Chain Adjuster for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Rear Rim",
+      "slug": "part-rear-rim",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/rear-rim.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Rear Rim for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Shock Absorber Extender",
+      "slug": "part-shock-absorber-extender",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/shock-absorber-extender.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Shock Absorber Extender for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Rear Carrier2",
+      "slug": "part-rear-carrier2",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/rear-carrier2.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Rear Carrier2 for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Front Tire",
+      "slug": "part-front-tire",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/front-tire.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Front Tire for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Rear Carrier1",
+      "slug": "part-rear-carrier1",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/rear-carrier1.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Rear Carrier1 for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Brake Master Cyliner Without Light",
+      "slug": "part-brake-master-cyliner-without-light",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/brake-master-cyliner-without-light.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Brake Master Cyliner Without Light for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Steering Stem Upper",
+      "slug": "part-steering-stem-upper",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/steering-stem-upper.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Steering Stem Upper for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Rear Chain Wheel",
+      "slug": "part-rear-chain-wheel",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/rear-chain-wheel.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Rear Chain Wheel for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Chain Guard",
+      "slug": "part-chain-guard",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/chain-guard.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Chain Guard for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Rear Absorber",
+      "slug": "part-rear-absorber",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/rear-absorber.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Rear Absorber for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Side Stand",
+      "slug": "part-side-stand",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/side-stand.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Side Stand for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Step Assy",
+      "slug": "part-step-assy",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/step-assy.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Step Assy for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Frame",
+      "slug": "part-frame",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/frame.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Frame for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Bumer U",
+      "slug": "part-bumer-u",
+      "categorySlug": "transmission-drive",
+      "image": "/site-assets/parts/transmission-drive/bumer-u.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Bumer U for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Valve Covers 01",
+      "slug": "part-valve-covers-01",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/valve-covers-01.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Valve Covers 01 for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Valve Covers 04",
+      "slug": "part-valve-covers-04",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/valve-covers-04.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Valve Covers 04 for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Rubber Assy",
+      "slug": "part-rubber-assy",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/rubber-assy.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Rubber Assy for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Valve Covers 05",
+      "slug": "part-valve-covers-05",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/valve-covers-05.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Valve Covers 05 for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Saddle",
+      "slug": "part-saddle",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/saddle.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Saddle for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Valve Covers 03",
+      "slug": "part-valve-covers-03",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/valve-covers-03.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Valve Covers 03 for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Valve Covers 02",
+      "slug": "part-valve-covers-02",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/valve-covers-02.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Valve Covers 02 for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Lock Set",
+      "slug": "part-lock-set",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/lock-set.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Lock Set for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Speedometer Drive Gear",
+      "slug": "part-speedometer-drive-gear",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/speedometer-drive-gear.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Speedometer Drive Gear for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Repair Tool Kit",
+      "slug": "part-repair-tool-kit",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/repair-tool-kit.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Repair Tool Kit for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Air Cleaner Comp",
+      "slug": "part-air-cleaner-comp",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/air-cleaner-comp.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Air Cleaner Comp for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Spring",
+      "slug": "part-spring",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/spring.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Spring for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Oil Filter",
+      "slug": "part-oil-filter",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/oil-filter.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Oil Filter for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Keychain",
+      "slug": "part-keychain",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/keychain.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Keychain for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Tank",
+      "slug": "part-tank",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/tank.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Tank for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Decorative Washer With Screw Set",
+      "slug": "part-decorative-washer-with-screw-set",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/decorative-washer-with-screw-set.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Decorative Washer With Screw Set for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Gloves",
+      "slug": "part-gloves",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/gloves.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Gloves for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Reflector",
+      "slug": "part-reflector",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/reflector.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Reflector for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Rearview Mirror",
+      "slug": "part-rearview-mirror",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/rearview-mirror.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Rearview Mirror for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Mirror",
+      "slug": "part-mirror",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/mirror.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Mirror for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Ignition Lock",
+      "slug": "part-ignition-lock",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/ignition-lock.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Ignition Lock for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Side Cover",
+      "slug": "part-side-cover",
+      "categorySlug": "general-accessories",
+      "image": "/site-assets/parts/general-accessories/side-cover.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Side Cover for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Switch Assy",
+      "slug": "part-switch-assy",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/switch-assy.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Switch Assy for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Main Cable",
+      "slug": "part-main-cable",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/main-cable.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Main Cable for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Main Wiring Harrness",
+      "slug": "part-main-wiring-harrness",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/main-wiring-harrness.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Main Wiring Harrness for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Turn Signals",
+      "slug": "part-turn-signals",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/turn-signals.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Turn Signals for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Ignition Kit",
+      "slug": "part-ignition-kit",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/ignition-kit.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Ignition Kit for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Battery",
+      "slug": "part-battery",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/battery.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Battery for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Decorative Light",
+      "slug": "part-decorative-light",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/decorative-light.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Decorative Light for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Disc Brake",
+      "slug": "part-disc-brake",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/disc-brake.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Disc Brake for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Hydraulic Brake",
+      "slug": "part-hydraulic-brake",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/hydraulic-brake.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Hydraulic Brake for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Headlight",
+      "slug": "part-headlight",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/headlight.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Headlight for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Brake Shoes",
+      "slug": "part-brake-shoes",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/brake-shoes.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Brake Shoes for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Hydraulic Brake",
+      "slug": "part-hydraulic-brake",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/hydraulic-brake.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Hydraulic Brake for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Indicators",
+      "slug": "part-indicators",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/indicators.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Indicators for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Battery",
+      "slug": "part-battery",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/battery.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Battery for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Speedometer Cable",
+      "slug": "part-speedometer-cable",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/speedometer-cable.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Speedometer Cable for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Clutch Cable",
+      "slug": "part-clutch-cable",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/clutch-cable.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Clutch Cable for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Meter Assy",
+      "slug": "part-meter-assy",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/meter-assy.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Meter Assy for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Regulator",
+      "slug": "part-regulator",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/regulator.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Regulator for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Brake Pedal",
+      "slug": "part-brake-pedal",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/brake-pedal.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Brake Pedal for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Throttle Cable",
+      "slug": "part-throttle-cable",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/throttle-cable.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Throttle Cable for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Odometer Cable",
+      "slug": "part-odometer-cable",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/odometer-cable.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Odometer Cable for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Meter Assy",
+      "slug": "part-meter-assy",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/meter-assy.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Meter Assy for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Brake Rod",
+      "slug": "part-brake-rod",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/brake-rod.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Brake Rod for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Tail Light",
+      "slug": "part-tail-light",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/tail-light.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Tail Light for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Relay",
+      "slug": "part-relay",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/relay.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Relay for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Ignition Coil",
+      "slug": "part-ignition-coil",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/ignition-coil.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Ignition Coil for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Flash",
+      "slug": "part-flash",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/flash.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Flash for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Electric Horns",
+      "slug": "part-electric-horns",
+      "categorySlug": "control-electrical",
+      "image": "/site-assets/parts/control-electrical/electric-horns.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Electric Horns for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Cam Comp",
+      "slug": "part-cam-comp",
+      "categorySlug": "engine-parts",
+      "image": "/site-assets/parts/engine-parts/cam-comp.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Cam Comp for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Case Cover L",
+      "slug": "part-case-cover-l",
+      "categorySlug": "engine-parts",
+      "image": "/site-assets/parts/engine-parts/case-cover-l.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Case Cover L for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Chain Cover",
+      "slug": "part-chain-cover",
+      "categorySlug": "engine-parts",
+      "image": "/site-assets/parts/engine-parts/chain-cover.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Chain Cover for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Clutch Disc",
+      "slug": "part-clutch-disc",
+      "categorySlug": "engine-parts",
+      "image": "/site-assets/parts/engine-parts/clutch-disc.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Clutch Disc for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Piston Ring",
+      "slug": "part-piston-ring",
+      "categorySlug": "engine-parts",
+      "image": "/site-assets/parts/engine-parts/piston-ring.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Piston Ring for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Cylinder Head",
+      "slug": "part-cylinder-head",
+      "categorySlug": "engine-parts",
+      "image": "/site-assets/parts/engine-parts/cylinder-head.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Cylinder Head for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Main&counter Shaft",
+      "slug": "part-main-and-counter-shaft",
+      "categorySlug": "engine-parts",
+      "image": "/site-assets/parts/engine-parts/main-and-counter-shaft.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Main&Counter Shaft for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Kick Starter Lever",
+      "slug": "part-kick-starter-lever",
+      "categorySlug": "engine-parts",
+      "image": "/site-assets/parts/engine-parts/kick-starter-lever.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Kick Starter Lever for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Under Rocker Assy",
+      "slug": "part-under-rocker-assy",
+      "categorySlug": "engine-parts",
+      "image": "/site-assets/parts/engine-parts/under-rocker-assy.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Under Rocker Assy for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Gear Shift Pedal",
+      "slug": "part-gear-shift-pedal",
+      "categorySlug": "engine-parts",
+      "image": "/site-assets/parts/engine-parts/gear-shift-pedal.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Gear Shift Pedal for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Case Cover R",
+      "slug": "part-case-cover-r",
+      "categorySlug": "engine-parts",
+      "image": "/site-assets/parts/engine-parts/case-cover-r.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Case Cover R for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Crank Shaft",
+      "slug": "part-crank-shaft",
+      "categorySlug": "engine-parts",
+      "image": "/site-assets/parts/engine-parts/crank-shaft.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Crank Shaft for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Piston",
+      "slug": "part-piston",
+      "categorySlug": "engine-parts",
+      "image": "/site-assets/parts/engine-parts/piston.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Piston for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Magnetic Coil",
+      "slug": "part-magnetic-coil",
+      "categorySlug": "engine-parts",
+      "image": "/site-assets/parts/engine-parts/magnetic-coil.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Magnetic Coil for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Side Cover",
+      "slug": "part-side-cover",
+      "categorySlug": "engine-parts",
+      "image": "/site-assets/parts/engine-parts/side-cover.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Side Cover for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Kick Starter Shaft",
+      "slug": "part-kick-starter-shaft",
+      "categorySlug": "engine-parts",
+      "image": "/site-assets/parts/engine-parts/kick-starter-shaft.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Kick Starter Shaft for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Engine",
+      "slug": "part-engine",
+      "categorySlug": "engine-parts",
+      "image": "/site-assets/parts/engine-parts/engine.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Engine for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Cylinder Comp",
+      "slug": "part-cylinder-comp",
+      "categorySlug": "engine-parts",
+      "image": "/site-assets/parts/engine-parts/cylinder-comp.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Cylinder Comp for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Engine Valve",
+      "slug": "part-engine-valve",
+      "categorySlug": "engine-parts",
+      "image": "/site-assets/parts/engine-parts/engine-valve.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Engine Valve for motorcycle repair, wholesale stock, and after-sales replacement."
+    },
+    {
+      "type": "part",
+      "name": "Counter Shaft",
+      "slug": "part-counter-shaft",
+      "categorySlug": "engine-parts",
+      "image": "/site-assets/parts/engine-parts/counter-shaft.jpg",
+      "price": "",
+      "size": "Common motorcycle fitment",
+      "featured": false,
+      "shortDescription": "Counter Shaft for motorcycle repair, wholesale stock, and after-sales replacement."
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Factory Aerial",
+      "src": "/site-assets/company/hongling-hero.jpg"
+    },
+    {
+      "title": "Factory Yard",
+      "src": "/site-assets/company/hongling-yard.jpg"
+    },
+    {
+      "title": "Factory Building",
+      "src": "/site-assets/company/hongling-building.jpg"
+    },
+    {
+      "title": "Warehouse",
+      "src": "/site-assets/company/warehouse-1.jpg"
+    },
+    {
+      "title": "Warehouse Loading",
+      "src": "/site-assets/company/warehouse-2.jpg"
+    },
+    {
+      "title": "Assembly Line",
+      "src": "/site-assets/company/assembly-1.jpg"
+    },
+    {
+      "title": "Quality Inspection",
+      "src": "/site-assets/company/assembly-2.jpg"
+    },
+    {
+      "title": "Early Africa Unloading",
+      "src": "/site-assets/company/africa-start.jpg"
+    },
+    {
+      "title": "Africa Factory Aerial",
+      "src": "/site-assets/company/africa-factory.jpg"
+    },
+    {
+      "title": "Partner Development",
+      "src": "/site-assets/company/partner-meeting.jpg"
+    },
+    {
+      "title": "Guest Visit",
+      "src": "/site-assets/company/visit-guest.jpg"
+    },
+    {
+      "title": "Market Development",
+      "src": "/site-assets/company/market-team.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Factory production overview",
+      "src": "/site-assets/videos/factory-video.mp4"
+    },
+    {
+      "title": "Market research and field visit",
+      "src": "/site-assets/videos/market-visit.mp4"
+    },
+    {
+      "title": "Dealer promotion activity",
+      "src": "/site-assets/videos/promo-activity.mp4"
+    },
+    {
+      "title": "HONLG 250GY field promotion",
+      "src": "/site-assets/videos/honlg-250gy.mp4"
+    },
+    {
+      "title": "HONLG 125-8 promotion",
+      "src": "/site-assets/videos/honlg-125-8.mp4"
+    },
+    {
+      "title": "Brand promotion film",
+      "src": "/site-assets/videos/promo-film.mp4"
+    }
+  ]
+}
